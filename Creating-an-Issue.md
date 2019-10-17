@@ -1,5 +1,3 @@
-# Creating an Issue
-
 Each issue must have the following details:
 
 - **Title**: Short and descriptive. Must include the part of the project which is affected and short (preferably unique) message describing the requested work (feature, bug, etc.).
@@ -19,7 +17,3 @@ Each issue must have the following details:
   - `type`: What is the type of work that needs to be done? Usually this won't change while working on the task.
     - `enhancement`: New feature or improving the code.
     - `bug`: Fix a problem in the project.
-
-# Work Process
-
-...
