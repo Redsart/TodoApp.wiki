@@ -17,3 +17,6 @@ Each issue must have the following details:
   - `type`: What is the type of work that needs to be done? Usually this won't change while working on the task.
     - `enhancement`: New feature or improving the code.
     - `bug`: Fix a problem in the project.
+  - `?`: Helper labels, to indicate that additional resources are required.
+    - `question` - There is a question that needs to be answered before proceeding with the task. This can be any additional resources, information, or task requirements.
+    - `help-wanted` - Needs help from fellow developer.
