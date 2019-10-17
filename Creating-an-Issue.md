@@ -8,6 +8,7 @@ Each issue must have the following details:
     - `blocker`: This is blocking another task. Must be done immediately.
     - `high`, `medium`, `low` - Higher priority must be done before lower.
   - `status`: Вhat is the current issue status. While working on the task this will change from `open` to `done`. See "Work Process" below for further details.
+    - `blocked`: Blocked by another task. Must add comment with the other task.
     - `open`: Initial status when creating the task, and no work has yet started.
     - `in-progress`: Work has started, but not yet finished. Or there are comments from the review process.
     - `review`: The developer has finished working on the task. Reviewer is making a code review.
