@@ -1,0 +1,1 @@
+![Work Process](https://github.com/Redsart/TodoApp/raw/master/Docs/work-process.png)
