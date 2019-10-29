@@ -10,12 +10,13 @@ The screen should look like this:
 ```
 --- TodoApp ---
 Welcome to your personal task manager. You can use it to create Todo's and track their progress.
+
 Available commands:
-    1: See all Todo's
-    2: Create New Todo
-    3: Search Todo's
-    9: About
-    0: Exit
+    l - See List of created Todo's
+    n - Create New Todo
+    s - Search Todo's
+    a - About
+    e - Exit
 Command: 
 ```
 
@@ -32,7 +33,26 @@ Command:
     - Id - Unique identifier for the Todo.
     - Created on - The date/time when the Todo is created.
     - Status - This is limited to the following values: Open, In Progress, Done.
-  - When the Todo is crated, the user should see a screen with the details of the new Todo.
+  - When the Todo is created, the user should be able to
+    - Create another Todo,
+    - See the full details of the new Todo,
+    - Go to previous screen or see a screen.
+  - The screen for creating a new Todo should look like this:
+```
+-- New Todo --
+
+Title: <User enters a title>
+Description: <User enters a description>
+Date Due: <User enters a valid date>
+
+Todo was created! Id: <Print Todo ID>
+
+Available commands:
+    n - Create New Todo,
+    d - See Todo Details,
+    b - Go Back to previous screen.
+Command:
+```
 
 - [ ] The user should be able to see list of created Todos.
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
@@ -40,9 +60,16 @@ Command:
   - In case there are alot of Todos and not all of them are visible on the screen, the user should be able to go to previous/next page with Todos.
   - The Todo list should be formatted as a table, with 3 columnt: Id, Name, Status.
   - The user should be able to select a Todo from the list in order to see full Todo details.
+  - The user should be able to:
+    - Select Todo Id to see its full details,
+    - See previous todos (if any),
+    - See next todos (if any),
+    - Go to previous screen.
   - The list should like this:
 ```
-Total Todos: 20. Showing 6-10.
+-- List of Todos --
+Total: 20. Showing 6-10.
+
 | Id | Name         | Status      |
 | -- | ------------ | ----------- |
 |  6 | Do something | Open        |
@@ -53,13 +80,11 @@ Total Todos: 20. Showing 6-10.
 
 Available commands:
     Task Id - See full task details,
-    p - Show previous 5 Todo's,
-    n - Show next 5 Todo's,
-    b - Go to previous screen.
+    p - Show Previous 5 Todo's,
+    n - Show Next 5 Todo's,
+    b - Go to Back previous screen.
 Command:
 ```
-    - The 'p' Command should not be available if showing the first Todo's and there are no previous Todos.
-    - The 'n' Command should not be available if showing the lastTodo's and there are no next Todos.
 
 TBD:
 - [ ] The user should be able to see details of specific Todo.
