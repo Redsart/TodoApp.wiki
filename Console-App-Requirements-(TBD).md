@@ -5,8 +5,8 @@ Console application, that is used to create and manage Todos.
 ## Functional requirements
 
 - [ ] When the user opens the app, he should see a Welcome message and list of available commands.
-The commands should provide a way for the user to access all other features.
-The screen should look like this:
+  - The commands should provide a way for the user to access all other features.
+  - The screen should look like this:
 ```
 -- TodoApp --
 Welcome to your personal task manager. You can use it to create Todo's and track their progress.
@@ -14,7 +14,6 @@ Welcome to your personal task manager. You can use it to create Todo's and track
 Available commands:
     l - See List of created Todo's
     n - Create New Todo
-    s - Search Todo's
     a - About
     e - Exit
 Command: 
@@ -61,6 +60,7 @@ Command:
   - The Todo list should be formatted as a table, with 3 columns: Id, Name, Status.
   - The user should be able to:
     - Select Todo Id to see its full details,
+    - Filter the Todo list,
     - See previous todos (if any),
     - See next todos (if any),
     - Go to previous screen.
@@ -79,10 +79,65 @@ Total: 20. Showing 6-10.
 
 Available commands:
     Task Id - See full task details,
+    f - Filter Todo list,
+    o - Order Todo list,
     p - Show Previous 5 Todo's,
     n - Show Next 5 Todo's,
     b - Go to Back previous screen.
 Command:
+```
+
+- [ ] The user should be able to filter the Todo list.
+  - The user should be able to search Todo's by: Title, Description, Status, Date due, Created on.
+  - The user should see the current list of Todo's.
+  - After the list, the user should be prompted for each of the fields. If any is left empty, no filter will be applied on it.
+  - After the user enters filter information, he should go back to the List view, with filters applied.
+  - The list should like this:
+```
+-- Filter Todos --
+Total: 20. Showing 6-10.
+
+| Id | Title        | Status      |
+| -- | ------------ | ----------- |
+|  6 | Do something | Open        |
+|  7 | Drink beer   | In progress |
+|  8 | Sleep        | Done        |
+|  9 | Todo A       | Done        |
+| 10 | Todo B       | Done        |
+
+Filter by:
+  Title: <User input>
+  Description: <User input>
+  Status (o/i/d): <User input>
+  Date due: <User input>
+  Created on: <User input>
+```
+- [ ] The user should be able to order the Todo list by specific field.
+  - The user should be able to order Todo's by: Id, Title, Description, Status, Date due, Created on.
+  - The user should see the current list of Todo's.
+  - After the list, the user should be prompted select the field to order by it.
+  - After the user enters filter information, he should go back to the List view, with order applied.
+  - The list should like this:
+```
+-- Order Todos --
+Total: 20. Showing 6-10.
+
+| Id | Title        | Status      |
+| -- | ------------ | ----------- |
+|  6 | Do something | Open        |
+|  7 | Drink beer   | In progress |
+|  8 | Sleep        | Done        |
+|  9 | Todo A       | Done        |
+| 10 | Todo B       | Done        |
+
+Available fields:
+  i - Id,
+  t - Title,
+  n - Description,
+  s - Status,
+  d - Date Due,
+  c - Created on.
+Order by:
 ```
 
 - [ ] The user should be able to see details of specific Todo.
@@ -95,7 +150,6 @@ Command:
   - The page should like this:
 ```
 -- Todo Details --
-Total: 20. Showing 6-10.
 
 Id:          6
 Title:       Drink beer
@@ -105,15 +159,70 @@ Date due:    31.10.2019
 Created on:  30.10.2019
 
 Available commands:
-    u - Update Todo,
+    s - Change Status,
+    u - Update Todo details,
     d - Delete Todo,
     b - Go to Back previous screen.
 Command:
 ```
 
-TBD:
-- [ ] The user should be able to edit specific Todos.
-- [ ] The user should be able to see delete specific Todo.
+- [ ] The user should be able to change the status of specific Todo.
+  - The functionality should be accessible by the user by selecting the Status command from Details screen.
+  - The user should be able to set the status to: Open, In progress, Done.
+  - If the user does not enter any value, the status will not be changed.
+  - After that the user should go to the Details screen.
+  - The page should like this:
+-- Change Todo Status --
+
+Id:          6
+Title:       Drink beer
+Description: You must drink a lot of beer tonight
+Status:      Open
+Date due:    31.10.2019
+Created on:  30.10.2019
+
+Select status:
+    o - Open
+    i - In Progress
+    d - Done
+Status:
+```
+
+- [ ] The user should be able to edit specific Todo.
+  - The functionality should be accessible by the user by selecting the Update command from Details screen.
+  - The user should be able to edit specific fields - Title, Description, Date due. The other fields cannot be modified.
+  - If any field is left empty, it will stay unmodified.
+  - When the user is done updating the Todo, he should be prompted to confirm the modification.
+  - After that, the user should return to Details screen.
+  - The page should like this:
+```
+-- Update Todo #6 --
+Leave empty to keep existing value.
+
+Title: <User input>
+Description: <User input>
+Date due: <User input>
+
+Confirm changes (y/n): <User input>
+```
+
+- [ ] The user should be able to delete specific Todo.
+  - When the user selects the Delete command from the Details screen, he should be prompted to confirm the operation.
+  - If the user confirms, the Todo should be deleted, and the he should go to the home screen.
+  - If the user cancels the operation, he should go to Details screen.
+    - The page should like this:
+-- Delete Todo --
+
+Id:          6
+Title:       Drink beer
+Description: You must drink a lot of beer tonight
+Status:      Open
+Date due:    31.10.2019
+Created on:  30.10.2019
+
+Confirm deletion (y/n):
+```
+
 
 ## Non Functional requirements
 
