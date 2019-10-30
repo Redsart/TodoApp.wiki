@@ -8,7 +8,7 @@ Console application, that is used to create and manage Todos.
 The commands should provide a way for the user to access all other features.
 The screen should look like this:
 ```
---- TodoApp ---
+-- TodoApp --
 Welcome to your personal task manager. You can use it to create Todo's and track their progress.
 
 Available commands:
@@ -57,9 +57,8 @@ Command:
 - [ ] The user should be able to see list of created Todos.
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
   - The user should see a limited number of Todos at the same time.
-  - In case there are alot of Todos and not all of them are visible on the screen, the user should be able to go to previous/next page with Todos.
-  - The Todo list should be formatted as a table, with 3 columnt: Id, Name, Status.
-  - The user should be able to select a Todo from the list in order to see full Todo details.
+  - In case there are a lot of Todos and not all of them are visible on the screen, the user should be able to go to previous/next page with Todos.
+  - The Todo list should be formatted as a table, with 3 columns: Id, Name, Status.
   - The user should be able to:
     - Select Todo Id to see its full details,
     - See previous todos (if any),
@@ -70,7 +69,7 @@ Command:
 -- List of Todos --
 Total: 20. Showing 6-10.
 
-| Id | Name         | Status      |
+| Id | Title        | Status      |
 | -- | ------------ | ----------- |
 |  6 | Do something | Open        |
 |  7 | Drink beer   | In progress |
@@ -86,8 +85,33 @@ Available commands:
 Command:
 ```
 
-TBD:
 - [ ] The user should be able to see details of specific Todo.
+  - The functionality should be accessible by the user by selecting the Todo from the list of Todo's.
+  - The user should see the full Todo details, in order: Id, Title, Description, Status, Date Due, Create on.
+  - The user should be able to:
+    - Update Todo details,
+    - Delete the Todo (after confirmation),
+    - Go to previous screen.
+  - The page should like this:
+```
+-- Todo Details --
+Total: 20. Showing 6-10.
+
+Id:          6
+Title:       Drink beer
+Description: You must drink a lot of beer tonight
+Status:      Open
+Date due:    31.10.2019
+Created on:  30.10.2019
+
+Available commands:
+    u - Update Todo,
+    d - Delete Todo,
+    b - Go to Back previous screen.
+Command:
+```
+
+TBD:
 - [ ] The user should be able to edit specific Todos.
 - [ ] The user should be able to see delete specific Todo.
 
