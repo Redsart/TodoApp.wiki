@@ -2,6 +2,10 @@
 
 Console application, that is used to create and manage Todos.
 
+## Summary
+
+
+
 ## Functional requirements
 
 - [ ] **When the user opens the app, he should see a Welcome message and list of available commands.**
@@ -228,4 +232,31 @@ Confirm deletion (y/n):
 
 ## Non Functional requirements
 
-TBD
+- [ ] **The application should use XML file to store the data.**
+
+- [ ] **The path to the XML should be provided as an argument on app startup.**
+  - If there is no path provided, use default path.
+  - In case the file does not exist or it is not a valid XML file, show an error.
+
+- [ ] **The app should accept an argument to create an XML file if it does not exists.**
+  - If the argument is `true` create XML file, if it does not exist. Do not show error message.
+  - If the argument is `false` and the file does not exist - show error message.
+  - The default value for the argument is:
+    - `false` when path is provided as argument;
+    - `true` when default path is used.
+
+- [ ] **Use best practices and code standards when developing the app.**
+  - Add a static code analyzer to the project.
+  - Code duplication should be minimal.
+
+- [ ] **The application should have automated tests.**
+  - Each unit of code should have unit tests.
+
+- [ ] **Each unit of code should be made independent and reusable.**
+  - A specific unit should have single responsibility.
+  - There should be circular dependencies.
+
+- [ ] **The application should be easy to extend and modify a specific part of it.**
+  - It should be made possible to create a different kind of app (e.g. desktop, mobile, web) and only change the bits responsible for the UI.
+  - The business logic  should be independent from the UI and the data store.
+  - A change in the data store method (e.g. JSON, SQL, noSQL) should not require changes in the business logic and the UI.
