@@ -4,7 +4,7 @@ Console application, that is used to create and manage Todos.
 
 ## Functional requirements
 
-- [ ] When the user opens the app, he should see a Welcome message and list of available commands.
+- [ ] **When the user opens the app, he should see a Welcome message and list of available commands.**
   - The commands should provide a way for the user to access all other features.
   - The screen should look like this:
 ```
@@ -19,9 +19,9 @@ Available commands:
 Command: 
 ```
 
-- [ ] Each time the screen is chaned, the old one should be cleared
+- [ ] **Each time the screen is changed, the old one should be cleared**
 
-- [ ] The user should be able to create a new Todo.
+- [ ] **The user should be able to create a new Todo.**
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
   - The user should be prompted to enter the task details, one by one.
   - The Todo should have the following details provided by the user:
@@ -53,7 +53,7 @@ Available commands:
 Command:
 ```
 
-- [ ] The user should be able to see list of created Todos.
+- [ ] **The user should be able to see list of created Todos.**
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
   - The user should see a limited number of Todos at the same time.
   - In case there are a lot of Todos and not all of them are visible on the screen, the user should be able to go to previous/next page with Todos.
@@ -87,7 +87,7 @@ Available commands:
 Command:
 ```
 
-- [ ] The user should be able to filter the Todo list.
+- [ ] **The user should be able to filter the Todo list.**
   - The user should be able to search Todo's by: Title, Description, Status, Date due, Created on.
   - The user should see the current list of Todo's.
   - After the list, the user should be prompted for each of the fields. If any is left empty, no filter will be applied on it.
@@ -112,7 +112,7 @@ Filter by:
   Date due: <User input>
   Created on: <User input>
 ```
-- [ ] The user should be able to order the Todo list by specific field.
+- [ ] **The user should be able to order the Todo list by specific field.**
   - The user should be able to order Todo's by: Id, Title, Description, Status, Date due, Created on.
   - The user should see the current list of Todo's.
   - After the list, the user should be prompted select the field to order by it.
@@ -140,7 +140,7 @@ Available fields:
 Order by:
 ```
 
-- [ ] The user should be able to see details of specific Todo.
+- [ ] **The user should be able to see details of specific Todo.**
   - The functionality should be accessible by the user by selecting the Todo from the list of Todo's.
   - The user should see the full Todo details, in order: Id, Title, Description, Status, Date Due, Create on.
   - The user should be able to:
@@ -166,7 +166,7 @@ Available commands:
 Command:
 ```
 
-- [ ] The user should be able to change the status of specific Todo.
+- [ ] **The user should be able to change the status of specific Todo.**
   - The functionality should be accessible by the user by selecting the Status command from Details screen.
   - The user should be able to set the status to: Open, In progress, Done.
   - If the user does not enter any value, the status will not be changed.
@@ -188,7 +188,7 @@ Select status:
 Status:
 ```
 
-- [ ] The user should be able to edit specific Todo.
+- [ ] **The user should be able to edit specific Todo.**
   - The functionality should be accessible by the user by selecting the Update command from Details screen.
   - The user should be able to edit specific fields - Title, Description, Date due. The other fields cannot be modified.
   - If any field is left empty, it will stay unmodified.
