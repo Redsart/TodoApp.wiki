@@ -172,6 +172,7 @@ Command:
   - If the user does not enter any value, the status will not be changed.
   - After that the user should go to the Details screen.
   - The page should like this:
+```
 -- Change Todo Status --
 
 Id:          6
@@ -211,6 +212,7 @@ Confirm changes (y/n): <User input>
   - If the user confirms, the Todo should be deleted, and the he should go to the home screen.
   - If the user cancels the operation, he should go to Details screen.
     - The page should like this:
+```
 -- Delete Todo --
 
 Id:          6
