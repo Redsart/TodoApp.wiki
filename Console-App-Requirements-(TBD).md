@@ -4,7 +4,26 @@ Console application, that is used to create and manage Todos.
 
 ## Summary
 
+- [Functional requirements](#functional-requirements)
+  - When the user opens the app, he should see a Welcome message and list of available commands.
+  - Each time the screen is changed, the old one should be cleared
+  - The user should be able to create a new Todo.
+  - The user should be able to see list of created Todos.
+  - The user should be able to filter the Todo list.
+  - The user should be able to order the Todo list by specific field.
+  - The user should be able to see details of specific Todo.
+  - The user should be able to change the status of specific Todo.
+  - The user should be able to edit specific Todo.
+  - The user should be able to delete specific Todo.
 
+- [Non Functional requirements](#non-functional-requirements)
+  - The application should use XML file to store the data.
+  - The path to the XML should be provided as an argument on app startup.
+  - The app should accept an argument to create an XML file if it does not exists.
+  - Use best practices and code standards when developing the app.
+  - The application should have automated tests.
+  - Each unit of code should be made independent and reusable.
+  - The application should be easy to extend and modify a specific part of it.
 
 ## Functional requirements
 
@@ -211,7 +230,7 @@ Date due: <User input>
 Confirm changes (y/n): <User input>
 ```
 
-- [ ] The user should be able to delete specific Todo.
+- [ ] **The user should be able to delete specific Todo.**
   - When the user selects the Delete command from the Details screen, he should be prompted to confirm the operation.
   - If the user confirms, the Todo should be deleted, and the he should go to the home screen.
   - If the user cancels the operation, he should go to Details screen.
