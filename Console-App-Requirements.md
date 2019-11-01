@@ -5,29 +5,29 @@ Console application, that is used to create and manage Todos.
 ## Summary
 
 - [Functional requirements](#functional-requirements)
-  - When the user opens the app, he should see a Welcome message and list of available commands.
-  - Each time the screen is changed, the old one should be cleared
-  - The user should be able to create a new Todo.
-  - The user should be able to see list of created Todos.
-  - The user should be able to filter the Todo list.
-  - The user should be able to order the Todo list by specific field.
-  - The user should be able to see details of specific Todo.
-  - The user should be able to change the status of specific Todo.
-  - The user should be able to edit specific Todo.
-  - The user should be able to delete specific Todo.
+  - [ ] When the user opens the app, he should see a Welcome message and list of available commands.
+  - [ ] Each time the screen is changed, the old one should be cleared
+  - [ ] The user should be able to create a new Todo.
+  - [ ] The user should be able to see list of created Todos.
+  - [ ] The user should be able to filter the Todo list.
+  - [ ] The user should be able to order the Todo list by specific field.
+  - [ ] The user should be able to see details of specific Todo.
+  - [ ] The user should be able to change the status of specific Todo.
+  - [ ] The user should be able to edit specific Todo.
+  - [ ] The user should be able to delete specific Todo.
 
 - [Non Functional requirements](#non-functional-requirements)
-  - The application should use XML file to store the data.
-  - The path to the XML should be provided as an argument on app startup.
-  - The app should accept an argument to create an XML file if it does not exists.
-  - Use best practices and code standards when developing the app.
-  - The application should have automated tests.
-  - Each unit of code should be made independent and reusable.
-  - The application should be easy to extend and modify a specific part of it.
+  - [ ] The application should use XML file to store the data.
+  - [ ] The path to the XML should be provided as an argument on app startup.
+  - [ ] The app should accept an argument to create an XML file if it does not exists.
+  - [ ] Use best practices and code standards when developing the app - [#19](../../issues/19)
+  - [ ] The application should have automated tests - [#15](../../issues/15), [#16](../../issues/16)
+  - [ ] Each unit of code should be made independent and reusable - [#20](../../issues/20)
+  - [ ] The application should be easy to extend and modify a specific part of it - [#20](../../issues/20)
 
 ## Functional requirements
 
-- [ ] **When the user opens the app, he should see a Welcome message and list of available commands.**
+- **When the user opens the app, he should see a Welcome message and list of available commands.**
   - The commands should provide a way for the user to access all other features.
   - The screen should look like this:
 ```
@@ -42,9 +42,9 @@ Available commands:
 Command: 
 ```
 
-- [ ] **Each time the screen is changed, the old one should be cleared**
+- **Each time the screen is changed, the old one should be cleared**
 
-- [ ] **The user should be able to create a new Todo.**
+- **The user should be able to create a new Todo.**
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
   - The user should be prompted to enter the task details, one by one.
   - The Todo should have the following details provided by the user:
@@ -76,7 +76,7 @@ Available commands:
 Command:
 ```
 
-- [ ] **The user should be able to see list of created Todos.**
+- **The user should be able to see list of created Todos.**
   - The functionality should be accessible by the user by choosing the respective command from the home screen.
   - The user should see a limited number of Todos at the same time.
   - In case there are a lot of Todos and not all of them are visible on the screen, the user should be able to go to previous/next page with Todos.
@@ -110,7 +110,7 @@ Available commands:
 Command:
 ```
 
-- [ ] **The user should be able to filter the Todo list.**
+- **The user should be able to filter the Todo list.**
   - The user should be able to search Todo's by: Title, Description, Status, Date due, Created on.
   - The user should see the current list of Todo's.
   - After the list, the user should be prompted for each of the fields. If any is left empty, no filter will be applied on it.
@@ -135,7 +135,7 @@ Filter by:
   Date due: <User input>
   Created on: <User input>
 ```
-- [ ] **The user should be able to order the Todo list by specific field.**
+- **The user should be able to order the Todo list by specific field.**
   - The user should be able to order Todo's by: Id, Title, Description, Status, Date due, Created on.
   - The user should see the current list of Todo's.
   - After the list, the user should be prompted select the field to order by it.
@@ -163,7 +163,7 @@ Available fields:
 Order by:
 ```
 
-- [ ] **The user should be able to see details of specific Todo.**
+- **The user should be able to see details of specific Todo.**
   - The functionality should be accessible by the user by selecting the Todo from the list of Todo's.
   - The user should see the full Todo details, in order: Id, Title, Description, Status, Date Due, Create on.
   - The user should be able to:
@@ -189,7 +189,7 @@ Available commands:
 Command:
 ```
 
-- [ ] **The user should be able to change the status of specific Todo.**
+- **The user should be able to change the status of specific Todo.**
   - The functionality should be accessible by the user by selecting the Status command from Details screen.
   - The user should be able to set the status to: Open, In progress, Done.
   - If the user does not enter any value, the status will not be changed.
@@ -212,7 +212,7 @@ Select status:
 Status:
 ```
 
-- [ ] **The user should be able to edit specific Todo.**
+- **The user should be able to edit specific Todo.**
   - The functionality should be accessible by the user by selecting the Update command from Details screen.
   - The user should be able to edit specific fields - Title, Description, Date due. The other fields cannot be modified.
   - If any field is left empty, it will stay unmodified.
@@ -230,7 +230,7 @@ Date due: <User input>
 Confirm changes (y/n): <User input>
 ```
 
-- [ ] **The user should be able to delete specific Todo.**
+- **The user should be able to delete specific Todo.**
   - When the user selects the Delete command from the Details screen, he should be prompted to confirm the operation.
   - If the user confirms, the Todo should be deleted, and the he should go to the home screen.
   - If the user cancels the operation, he should go to Details screen.
@@ -251,31 +251,31 @@ Confirm deletion (y/n):
 
 ## Non Functional requirements
 
-- [ ] **The application should use XML file to store the data.**
+- **The application should use XML file to store the data.**
 
-- [ ] **The path to the XML should be provided as an argument on app startup.**
+- **The path to the XML should be provided as an argument on app startup.**
   - If there is no path provided, use default path.
   - In case the file does not exist or it is not a valid XML file, show an error.
 
-- [ ] **The app should accept an argument to create an XML file if it does not exists.**
+- **The app should accept an argument to create an XML file if it does not exists.**
   - If the argument is `true` create XML file, if it does not exist. Do not show error message.
   - If the argument is `false` and the file does not exist - show error message.
   - The default value for the argument is:
     - `false` when path is provided as argument;
     - `true` when default path is used.
 
-- [ ] **Use best practices and code standards when developing the app.**
+- **Use best practices and code standards when developing the app.**
   - Add a static code analyzer to the project.
   - Code duplication should be minimal.
 
-- [ ] **The application should have automated tests.**
+- **The application should have automated tests.**
   - Each unit of code should have unit tests.
 
-- [ ] **Each unit of code should be made independent and reusable.**
+- **Each unit of code should be made independent and reusable.**
   - A specific unit should have single responsibility.
   - There should be circular dependencies.
 
-- [ ] **The application should be easy to extend and modify a specific part of it.**
+- **The application should be easy to extend and modify a specific part of it.**
   - It should be made possible to create a different kind of app (e.g. desktop, mobile, web) and only change the bits responsible for the UI.
   - The business logic  should be independent from the UI and the data store.
   - A change in the data store method (e.g. JSON, SQL, noSQL) should not require changes in the business logic and the UI.
