@@ -20,7 +20,7 @@ Console application, that is used to create and manage Todos.
   - [ ] The application should use XML file to store the data.
   - [ ] The path to the XML should be provided as an argument on app startup.
   - [ ] The app should accept an argument to create an XML file if it does not exists.
-  - [ ] Use best practices and code standards when developing the app - [#19](../../issues/19)
+  - [ ] Use best practices and code standards when developing the app - [#19](../issues/19)
   - [ ] The application should have automated tests - [#15](../../issues/15), [#16](../../issues/16)
   - [ ] Each unit of code should be made independent and reusable - [#20](../../issues/20)
   - [ ] The application should be easy to extend and modify a specific part of it - [#20](../../issues/20)
