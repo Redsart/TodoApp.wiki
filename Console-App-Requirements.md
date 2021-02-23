@@ -17,13 +17,13 @@ Console application, that is used to create and manage Todos.
   - [ ] The user should be able to delete specific Todo.
 
 - [Non Functional requirements](#non-functional-requirements)
-  - [ ] The application should use XML file to store the data.
+  - [x] The application should use XML file to store the data. [~#24~](../issues/24)
   - [ ] The path to the XML should be provided as an argument on app startup.
   - [ ] The app should accept an argument to create an XML file if it does not exists.
-  - [x] Use best practices and code standards when developing the app - [#19](../issues/19)
-  - [ ] The application should have automated tests - [#15](../issues/15), [#16](../issues/16)
-  - [ ] Each unit of code should be made independent and reusable - [#20](../issues/20)
-  - [ ] The application should be easy to extend and modify a specific part of it - [#20](../issues/20)
+  - [x] Use best practices and code standards when developing the app. [~#19~](../issues/19)
+  - [ ] The application should have automated tests - [#15](../issues/15), [#16](../issues/16), [~#27~](../issues/27), [~#29~](../issues/29), [#31](../issues/31)
+  - [ ] Each unit of code should be made independent and reusable - [#20](../issues/20), [~#27~](../issues/27)
+  - [ ] The application should be easy to extend and modify a specific part of it - [#20](../issues/20), [~#27~](../issues/27)
 
 ## Functional requirements
 
